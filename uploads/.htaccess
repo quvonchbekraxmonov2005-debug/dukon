@@ -1,0 +1,4 @@
+# Yuklangan fayllar ichida PHP kodi ishlamasligi uchun
+<FilesMatch "\.(php|phtml|phar)$">
+    Require all denied
+</FilesMatch>

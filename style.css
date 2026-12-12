@@ -1,0 +1,49 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* Slayder fonlari */
+.slayder-fon-1 {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+.slayder-fon-2 {
+  background: linear-gradient(135deg, #1e3a8a, #0f172a);
+}
+
+.slayder-fon-3 {
+  background: linear-gradient(135deg, #064e3b, #0f172a);
+}
+
+/* Mahsulot rasmlari bir xil balandlikda turishi uchun */
+.rasm-qutisi {
+  height: 210px;
+}
+
+.rasm-qutisi img {
+  max-height: 180px;
+  object-fit: contain;
+}
+
+.mahsulot-karta {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mahsulot-karta:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+/* ---- 3-mustaqil ish: qo'shimchalar ---- */
+body { background-color: var(--bs-tertiary-bg); color: var(--bs-body-color); }
+#bizhaqimizda { background: var(--bs-body-bg); }
+.rasm-qutisi { background: #f1f5f9; border-radius: var(--bs-card-inner-border-radius) var(--bs-card-inner-border-radius) 0 0; }
+#mahsulotRoyxati.yuklanmoqda { opacity: 0.5; pointer-events: none; }
+.sevimli-btn { z-index: 1; }
+#yuqoriga { position: fixed; right: 20px; bottom: 20px; width: 46px; height: 46px; opacity: 0; visibility: hidden; transition: opacity .3s; z-index: 1030; }
+#yuqoriga.korinadi { opacity: 1; visibility: visible; }
