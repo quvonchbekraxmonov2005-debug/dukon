@@ -1,7 +1,5 @@
 -- TexnoDunyo ma'lumotlar bazasi
--- phpMyAdmin > Import orqali shu faylni yuklang.
-CREATE DATABASE IF NOT EXISTS texnodunyo CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE texnodunyo;
+-- Avval maqsadli bazani yarating va tanlang, keyin phpMyAdmin > Import orqali yuklang.
 
 DROP TABLE IF EXISTS order_items, orders, products, categories, remember_tokens, users;
 
